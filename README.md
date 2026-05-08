@@ -20,13 +20,13 @@
 
 ## 🎥 Demo Video
 
-**YouTube Link:** [Add your YouTube link here]
+**YouTube Link:** https://youtu.be/U_pMykWThsU?si=Xws6799SCUJjhAWp
 
 ---
 
 ## 📌 GitHub Repository
 
-**GitHub URL:** [Add your public GitHub URL here]
+**GitHub URL:** https://github.com/adilrajper012-ui/BloodDonorFinder-OOP
 
 ---
 
